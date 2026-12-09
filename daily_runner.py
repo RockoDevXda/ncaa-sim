@@ -1,18 +1,21 @@
 import os
+import re
 import json
 import time
 import random
 import requests
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "")
 DASHBOARD_URL = os.getenv("DASHBOARD_URL", "https://rockodevxda.github.io/sports-command-center/")
+NCAA_HISTORY_FILE = "recap_history.json"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 }
 
 espn_stats_cache = {}
+espn_scoreboard_cache = {}
 
 
 def safe_float(val, default=0.0):
@@ -22,15 +25,23 @@ def safe_float(val, default=0.0):
         return default
 
 
+def load_json_list(path):
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, "r") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
 def load_previous_lines():
     """Reads existing daily_slate.json safely to preserve opening spreads & totals."""
-    if not os.path.exists("daily_slate.json"):
+    prev = load_json_list("daily_slate.json")
+    if not prev:
         return {}
     try:
-        with open("daily_slate.json", "r") as f:
-            prev = json.load(f)
-        if not isinstance(prev, list):
-            return {}
         out = {}
         for g in prev:
             if not isinstance(g, dict):
@@ -48,18 +59,30 @@ def load_previous_lines():
         return {}
 
 
-def fetch_todays_games(prev_lines):
-    today_str = datetime.now().strftime("%Y%m%d")
+def fetch_ncaa_scoreboard(date_yyyymmdd):
+    if date_yyyymmdd in espn_scoreboard_cache:
+        return espn_scoreboard_cache[date_yyyymmdd]
     url = (
         f"https://site.api.espn.com/apis/site/v2/sports/basketball/"
-        f"mens-college-basketball/scoreboard?dates={today_str}&groups=50&limit=200"
+        f"mens-college-basketball/scoreboard?dates={date_yyyymmdd}&groups=50&limit=200"
     )
-    resp = requests.get(url, headers=HEADERS, timeout=15)
-    resp.raise_for_status()
-    data = resp.json()
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        events = resp.json().get("events", []) or []
+        espn_scoreboard_cache[date_yyyymmdd] = events
+        return events
+    except Exception as e:
+        print(f"ESPN NCAA scoreboard error ({date_yyyymmdd}): {e}")
+        return []
+
+
+def fetch_todays_games(prev_lines):
+    today_str = datetime.now().strftime("%Y%m%d")
+    raw_events = fetch_ncaa_scoreboard(today_str)
 
     games = []
-    for event in data.get("events", []):
+    for event in raw_events:
         comp = event["competitions"][0]
         competitors = comp["competitors"]
         home = next(c for c in competitors if c["homeAway"] == "home")
@@ -286,6 +309,169 @@ def prob_to_american_odds(prob_pct):
     return f"+{int(round(100 * (1 - p) / p))}"
 
 
+def _american_to_decimal(odds):
+    n = safe_float(odds, -110.0)
+    if n == 0 or (-100 < n < 100):
+        return 1.909
+    return (1.0 + n / 100.0) if n > 0 else (1.0 + 100.0 / abs(n))
+
+
+def _calc_ev_pct(prob_pct, odds_am):
+    p = max(0.0, min(1.0, safe_float(prob_pct, 50.0) / 100.0))
+    q = 1.0 - p
+    b = max(0.01, _american_to_decimal(odds_am) - 1.0)
+    return round(((p * b) - q) * 100.0, 1)
+
+
+def _find_ncaa_event(events_map, gid, away_short, home_short):
+    if gid and gid in events_map:
+        return events_map[gid]
+    a_up = (away_short or "").upper().strip()
+    h_up = (home_short or "").upper().strip()
+    for ev in events_map.values():
+        comp = ((ev.get("competitions") or [{}])[0]) if isinstance(ev, dict) else {}
+        comps = comp.get("competitors") or []
+        away_abbr = next((str((c.get("team") or {}).get("abbreviation") or "").upper() for c in comps if c.get("homeAway") == "away"), "")
+        home_abbr = next((str((c.get("team") or {}).get("abbreviation") or "").upper() for c in comps if c.get("homeAway") == "home"), "")
+        if (a_up and away_abbr == a_up) or (h_up and home_abbr == h_up):
+            return ev
+    return None
+
+
+def append_and_grade_ncaa_history(ncaa_games):
+    existing = load_json_list(NCAA_HISTORY_FILE)
+    ledger = {row["id"]: row for row in existing if isinstance(row, dict) and row.get("id")}
+
+    now_utc = datetime.now(timezone.utc)
+    today_ymd = now_utc.strftime("%Y%m%d")
+    today_iso = now_utc.strftime("%Y-%m-%d")
+    now_ms = int(now_utc.timestamp() * 1000)
+
+    for g in (ncaa_games or []):
+        if not isinstance(g, dict) or g.get("verified_d1") is False:
+            continue
+        away_lbl = g.get("away_short") or g.get("away_abbr") or g.get("away_team") or "AWY"
+        home_lbl = g.get("home_short") or g.get("home_abbr") or g.get("home_team") or "HOM"
+
+        if g.get("has_line") and g.get("spread_pick") and abs(safe_float(g.get("home_spread"))) <= 24.5:
+            odds = g.get("best_odds") if g.get("best_odds") is not None else -110
+            prob = safe_float(g.get("spread_cover_pct"), 50.0)
+            ev_pct = _calc_ev_pct(prob, odds)
+            if ev_pct >= 3.0:
+                uid = f"NCAA-{g.get('id')}-ats"
+                ledger.setdefault(uid, {
+                    "id": uid,
+                    "dateYmd": today_ymd,
+                    "dateIso": today_iso,
+                    "dateStr": today_iso[5:],
+                    "ts": now_ms,
+                    "sport": "NCAA",
+                    "marketType": "SPREADS",
+                    "gameId": str(g.get("id") or ""),
+                    "awayShort": away_lbl,
+                    "homeShort": home_lbl,
+                    "gameLabel": f"{away_lbl} @ {home_lbl}",
+                    "badge": "NCAA Spread",
+                    "title": g["spread_pick"],
+                    "pickText": g["spread_pick"],
+                    "book": g.get("best_book") or "Consensus",
+                    "oddsAm": odds,
+                    "probPct": prob,
+                    "evPct": ev_pct,
+                    "qualified": ev_pct >= 8.0 and prob >= 60.0,
+                    "hit": None,
+                    "unitDelta": 0.0,
+                    "finalText": "Awaiting result",
+                })
+
+        if g.get("has_total") and g.get("total_pick") and safe_float(g.get("total_edge_pts")) <= 14.0:
+            odds = g.get("total_best_odds") if g.get("total_best_odds") is not None else (g.get("best_odds") or -110)
+            prob = safe_float(g.get("total_cover_pct"), 50.0)
+            ev_pct = _calc_ev_pct(prob, odds)
+            if ev_pct >= 3.0:
+                uid = f"NCAA-{g.get('id')}-total"
+                tp = g["total_pick"]
+                ledger.setdefault(uid, {
+                    "id": uid,
+                    "dateYmd": today_ymd,
+                    "dateIso": today_iso,
+                    "dateStr": today_iso[5:],
+                    "ts": now_ms,
+                    "sport": "NCAA",
+                    "marketType": "TOTALS",
+                    "gameId": str(g.get("id") or ""),
+                    "awayShort": away_lbl,
+                    "homeShort": home_lbl,
+                    "gameLabel": f"{away_lbl} @ {home_lbl}",
+                    "badge": "NCAA Total",
+                    "title": f"{away_lbl}/{home_lbl} {tp}",
+                    "side": "U" if str(tp).startswith("U") else "O",
+                    "line": safe_float(g.get("over_under")),
+                    "book": g.get("total_best_book") or g.get("best_book") or "Consensus",
+                    "oddsAm": odds,
+                    "probPct": prob,
+                    "evPct": ev_pct,
+                    "qualified": ev_pct >= 8.0 and prob >= 60.0,
+                    "hit": None,
+                    "unitDelta": 0.0,
+                    "finalText": "Awaiting result",
+                })
+
+    pending_dates = {
+        str(r["dateYmd"]).replace("-", "")
+        for r in ledger.values()
+        if r.get("hit") is None and r.get("dateYmd")
+    }
+    for offset in (-1, 0):
+        pending_dates.add((now_utc + timedelta(days=offset)).strftime("%Y%m%d"))
+
+    ncaa_events = {}
+    for d in sorted(pending_dates):
+        for ev in fetch_ncaa_scoreboard(d):
+            eid = str(ev.get("id") or "")
+            if eid:
+                ncaa_events[eid] = ev
+
+    for r in ledger.values():
+        if r.get("hit") is not None:
+            continue
+        ev = _find_ncaa_event(ncaa_events, str(r.get("gameId") or ""), r.get("awayShort", ""), r.get("homeShort", ""))
+        if not ev or ((ev.get("status") or {}).get("type") or {}).get("state") != "post":
+            continue
+
+        comp = ((ev.get("competitions") or [{}])[0])
+        comps = comp.get("competitors") or []
+        away_c = next((c for c in comps if c.get("homeAway") == "away"), {})
+        home_c = next((c for c in comps if c.get("homeAway") == "home"), {})
+        a_s = safe_float((away_c or {}).get("score"))
+        h_s = safe_float((home_c or {}).get("score"))
+        a_abbr = ((away_c.get("team") or {}).get("abbreviation")) or r.get("awayShort", "AWY")
+        h_abbr = ((home_c.get("team") or {}).get("abbreviation")) or r.get("homeShort", "HOM")
+        dec = _american_to_decimal(r.get("oddsAm", -110))
+
+        if r.get("marketType") == "TOTALS":
+            comb = a_s + h_s
+            tgt = safe_float(r.get("line"))
+            hit = (comb > tgt) if r.get("side") == "O" else (comb < tgt)
+            r["hit"] = hit
+            r["unitDelta"] = round(dec - 1.0, 2) if hit else -1.0
+            r["finalText"] = f"{a_abbr} {int(a_s)} - {h_abbr} {int(h_s)} • Tot {int(comb)} vs {tgt}"
+        else:
+            parts = str(r.get("pickText") or r.get("title") or "").split(" ")
+            ln = safe_float(parts[-1]) if parts and re.match(r"^[-+]?\d+(?:\.\d+)?$", parts[-1]) else 0.0
+            tm = " ".join(parts[:-1])
+            marg = (h_s + ln - a_s) if tm in (r.get("homeShort"), h_abbr) else (a_s + ln - h_s)
+            hit = marg > 0
+            r["hit"] = hit
+            r["unitDelta"] = round(dec - 1.0, 2) if hit else -1.0
+            r["finalText"] = f"{a_abbr} {int(a_s)} - {h_abbr} {int(h_s)} (Final)"
+
+    sorted_rows = sorted(ledger.values(), key=lambda x: x.get("ts", 0), reverse=True)
+    with open(NCAA_HISTORY_FILE, "w") as f:
+        json.dump(sorted_rows, f, indent=2)
+    print(f"Updated {NCAA_HISTORY_FILE} ({len(sorted_rows)} total NCAA records).")
+
+
 def send_discord_report(results):
     if not DISCORD_WEBHOOK_URL:
         return
@@ -411,6 +597,7 @@ if __name__ == "__main__":
     with open("daily_slate.json", "w") as f:
         json.dump(results, f, indent=2)
 
+    append_and_grade_ncaa_history(results)
     send_discord_report(results)
     movers_cnt = sum(1 for g in results if g.get("has_move"))
     print(f"Completed {len(results)} NCAA simulations ({movers_cnt} line moves detected).")
