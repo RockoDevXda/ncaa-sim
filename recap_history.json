@@ -1,5 +1,29 @@
 [
   {
+    "id": "NCAA-401925883-ats",
+    "dateYmd": "20261211",
+    "dateIso": "2026-12-11",
+    "dateStr": "12-11",
+    "ts": 1797031765715,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401925883",
+    "awayShort": "Montana St",
+    "homeShort": "San Diego St",
+    "gameLabel": "Montana St @ San Diego St",
+    "badge": "NCAA Spread",
+    "title": "Montana St +13.5",
+    "pickText": "Montana St +13.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 89.6,
+    "evPct": 71.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
     "id": "NCAA-401926231-total",
     "dateYmd": "20261211",
     "dateIso": "2026-12-11",
@@ -20,9 +44,9 @@
     "probPct": 65.7,
     "evPct": 25.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "DEN 81 - UTSA 73 \u2022 Tot 154 vs 145.5"
   },
   {
     "id": "NCAA-401925928-ats",
