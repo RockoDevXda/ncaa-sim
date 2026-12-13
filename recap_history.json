@@ -19,9 +19,9 @@
     "probPct": 79.4,
     "evPct": 51.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "ALCN 76 - FGCU 87 (Final)"
   },
   {
     "id": "NCAA-401922214-total",
@@ -44,9 +44,9 @@
     "probPct": 79.1,
     "evPct": 51.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "ALCN 76 - FGCU 87 \u2022 Tot 163 vs 152.5"
   },
   {
     "id": "NCAA-401921246-ats",
@@ -68,9 +68,9 @@
     "probPct": 76.0,
     "evPct": 45.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NAVY 76 - UWF 73 (Final)"
   },
   {
     "id": "NCAA-401920386-ats",
@@ -92,9 +92,9 @@
     "probPct": 89.1,
     "evPct": 70.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "RAD 48 - VT 86 (Final)"
   },
   {
     "id": "NCAA-401920386-total",
@@ -117,9 +117,9 @@
     "probPct": 85.2,
     "evPct": 62.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "RAD 48 - VT 86 \u2022 Tot 134 vs 144.5"
   },
   {
     "id": "NCAA-401918983-ats",
@@ -141,9 +141,9 @@
     "probPct": 56.8,
     "evPct": 8.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "ECU 62 - APP 89 (Final)"
   },
   {
     "id": "NCAA-401918983-total",
@@ -166,9 +166,9 @@
     "probPct": 75.9,
     "evPct": 44.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "ECU 62 - APP 89 \u2022 Tot 151 vs 139.5"
   },
   {
     "id": "NCAA-401921136-ats",
@@ -190,9 +190,9 @@
     "probPct": 79.8,
     "evPct": 52.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "USC 69 - TTU 63 (Final)"
   },
   {
     "id": "NCAA-401921136-total",
@@ -215,9 +215,9 @@
     "probPct": 77.7,
     "evPct": 48.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "USC 69 - TTU 63 \u2022 Tot 132 vs 144.5"
   },
   {
     "id": "NCAA-401926832-ats",
@@ -239,9 +239,9 @@
     "probPct": 72.8,
     "evPct": 39.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MONM 57 - RMU 76 (Final)"
   },
   {
     "id": "NCAA-401926832-total",
@@ -264,9 +264,9 @@
     "probPct": 67.7,
     "evPct": 29.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MONM 57 - RMU 76 \u2022 Tot 133 vs 136.5"
   },
   {
     "id": "NCAA-401912218-ats",
@@ -288,9 +288,9 @@
     "probPct": 64.3,
     "evPct": 22.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "AMER 75 - UMES 42 (Final)"
   },
   {
     "id": "NCAA-401912218-total",
@@ -313,9 +313,9 @@
     "probPct": 59.1,
     "evPct": 12.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "AMER 75 - UMES 42 \u2022 Tot 117 vs 130.5"
   },
   {
     "id": "NCAA-401925053-ats",
