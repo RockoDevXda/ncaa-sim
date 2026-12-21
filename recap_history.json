@@ -1,5 +1,201 @@
 [
   {
+    "id": "NCAA-401922257-ats",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401922257",
+    "awayShort": "West Florida",
+    "homeShort": "North Alabama",
+    "gameLabel": "West Florida @ North Alabama",
+    "badge": "NCAA Spread",
+    "title": "West Florida +2.5",
+    "pickText": "West Florida +2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 66.5,
+    "evPct": 27.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401922257-total",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401922257",
+    "awayShort": "West Florida",
+    "homeShort": "North Alabama",
+    "gameLabel": "West Florida @ North Alabama",
+    "badge": "NCAA Total",
+    "title": "West Florida/North Alabama O 146.5",
+    "side": "O",
+    "line": 146.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 77.8,
+    "evPct": 48.5,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401925018-ats",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401925018",
+    "awayShort": "Lamar",
+    "homeShort": "UT Rio Grande",
+    "gameLabel": "Lamar @ UT Rio Grande",
+    "badge": "NCAA Spread",
+    "title": "Lamar +2.5",
+    "pickText": "Lamar +2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 77.1,
+    "evPct": 47.2,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401925018-total",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401925018",
+    "awayShort": "Lamar",
+    "homeShort": "UT Rio Grande",
+    "gameLabel": "Lamar @ UT Rio Grande",
+    "badge": "NCAA Total",
+    "title": "Lamar/UT Rio Grande O 153.5",
+    "side": "O",
+    "line": 153.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 75.3,
+    "evPct": 43.8,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920823-ats",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401920823",
+    "awayShort": "SE Louisiana",
+    "homeShort": "N'Western St",
+    "gameLabel": "SE Louisiana @ N'Western St",
+    "badge": "NCAA Spread",
+    "title": "N'Western St -2.5",
+    "pickText": "N'Western St -2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 67.1,
+    "evPct": 28.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920823-total",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401920823",
+    "awayShort": "SE Louisiana",
+    "homeShort": "N'Western St",
+    "gameLabel": "SE Louisiana @ N'Western St",
+    "badge": "NCAA Total",
+    "title": "SE Louisiana/N'Western St O 134.5",
+    "side": "O",
+    "line": 134.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 68.2,
+    "evPct": 30.2,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401917958-ats",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401917958",
+    "awayShort": "Lipscomb",
+    "homeShort": "Austin Peay",
+    "gameLabel": "Lipscomb @ Austin Peay",
+    "badge": "NCAA Spread",
+    "title": "Lipscomb +5.5",
+    "pickText": "Lipscomb +5.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 77.5,
+    "evPct": 48.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401917958-total",
+    "dateYmd": "20261221",
+    "dateIso": "2026-12-21",
+    "dateStr": "12-21",
+    "ts": 1797866286295,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401917958",
+    "awayShort": "Lipscomb",
+    "homeShort": "Austin Peay",
+    "gameLabel": "Lipscomb @ Austin Peay",
+    "badge": "NCAA Total",
+    "title": "Lipscomb/Austin Peay U 161.5",
+    "side": "U",
+    "line": 161.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 79.6,
+    "evPct": 52.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
     "id": "NCAA-401924996-ats",
     "dateYmd": "20261221",
     "dateIso": "2026-12-21",
@@ -2003,9 +2199,9 @@
     "probPct": 56.2,
     "evPct": 7.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UND 55 - MTST 82 (Final)"
   },
   {
     "id": "NCAA-401925884-total",
@@ -2028,9 +2224,9 @@
     "probPct": 71.5,
     "evPct": 36.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UND 55 - MTST 82 \u2022 Tot 137 vs 149.5"
   },
   {
     "id": "NCAA-401923266-ats",
@@ -2052,9 +2248,9 @@
     "probPct": 69.8,
     "evPct": 33.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "FAU 74 - CSU 96 (Final)"
   },
   {
     "id": "NCAA-401923266-total",
@@ -2077,9 +2273,9 @@
     "probPct": 60.1,
     "evPct": 14.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "FAU 74 - CSU 96 \u2022 Tot 170 vs 156.5"
   },
   {
     "id": "NCAA-401929397-ats",
@@ -2101,9 +2297,9 @@
     "probPct": 55.2,
     "evPct": 5.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "KENT 63 - OMA 56 (Final)"
   },
   {
     "id": "NCAA-401929397-total",
@@ -2126,9 +2322,9 @@
     "probPct": 56.4,
     "evPct": 7.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "KENT 63 - OMA 56 \u2022 Tot 119 vs 144.5"
   },
   {
     "id": "NCAA-401917582-ats",
@@ -2150,9 +2346,9 @@
     "probPct": 77.0,
     "evPct": 47.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "USD 59 - ASU 78 (Final)"
   },
   {
     "id": "NCAA-401917582-total",
@@ -2175,9 +2371,9 @@
     "probPct": 82.0,
     "evPct": 56.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "USD 59 - ASU 78 \u2022 Tot 137 vs 140.5"
   },
   {
     "id": "NCAA-401913533-ats",
@@ -2199,9 +2395,9 @@
     "probPct": 59.6,
     "evPct": 13.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "ILL 103 - MIZ 91 (Final)"
   },
   {
     "id": "NCAA-401913533-total",
@@ -2224,9 +2420,9 @@
     "probPct": 80.3,
     "evPct": 53.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "ILL 103 - MIZ 91 \u2022 Tot 194 vs 170.5"
   },
   {
     "id": "NCAA-401911236-total",
@@ -2249,9 +2445,9 @@
     "probPct": 74.2,
     "evPct": 41.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NEV 89 - LUC 86 \u2022 Tot 175 vs 141.5"
   },
   {
     "id": "NCAA-401930158-ats",
@@ -2273,9 +2469,9 @@
     "probPct": 57.5,
     "evPct": 9.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "HOW 67 - UTEP 80 (Final)"
   },
   {
     "id": "NCAA-401930158-total",
@@ -2298,9 +2494,9 @@
     "probPct": 63.6,
     "evPct": 21.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "HOW 67 - UTEP 80 \u2022 Tot 147 vs 140.5"
   },
   {
     "id": "NCAA-401929008-ats",
@@ -2322,9 +2518,9 @@
     "probPct": 62.5,
     "evPct": 19.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UCI 72 - HAW 70 (Final)"
   },
   {
     "id": "NCAA-401929008-total",
@@ -2347,9 +2543,9 @@
     "probPct": 85.7,
     "evPct": 63.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "UCI 72 - HAW 70 \u2022 Tot 142 vs 141.5"
   },
   {
     "id": "NCAA-401921677-ats",
