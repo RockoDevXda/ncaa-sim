@@ -1,5 +1,298 @@
 [
   {
+    "id": "NCAA-401920874-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401920874",
+    "awayShort": "NJIT",
+    "homeShort": "Wagner",
+    "gameLabel": "NJIT @ Wagner",
+    "badge": "NCAA Spread",
+    "title": "Wagner -2.5",
+    "pickText": "Wagner -2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 61.3,
+    "evPct": 17.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920874-total",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401920874",
+    "awayShort": "NJIT",
+    "homeShort": "Wagner",
+    "gameLabel": "NJIT @ Wagner",
+    "badge": "NCAA Total",
+    "title": "NJIT/Wagner U 131.5",
+    "side": "U",
+    "line": 131.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 71.6,
+    "evPct": 36.7,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401928827-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401928827",
+    "awayShort": "Ohio",
+    "homeShort": "Robert Morris",
+    "gameLabel": "Ohio @ Robert Morris",
+    "badge": "NCAA Spread",
+    "title": "Ohio -6.5",
+    "pickText": "Ohio -6.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 82.3,
+    "evPct": 57.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401928827-total",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401928827",
+    "awayShort": "Ohio",
+    "homeShort": "Robert Morris",
+    "gameLabel": "Ohio @ Robert Morris",
+    "badge": "NCAA Total",
+    "title": "Ohio/Robert Morris U 147.5",
+    "side": "U",
+    "line": 147.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 62.2,
+    "evPct": 18.7,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401929173-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401929173",
+    "awayShort": "New Mexico",
+    "homeShort": "Boise St",
+    "gameLabel": "New Mexico @ Boise St",
+    "badge": "NCAA Spread",
+    "title": "Boise St +2.5",
+    "pickText": "Boise St +2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 57.0,
+    "evPct": 8.8,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401929173-total",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401929173",
+    "awayShort": "New Mexico",
+    "homeShort": "Boise St",
+    "gameLabel": "New Mexico @ Boise St",
+    "badge": "NCAA Total",
+    "title": "New Mexico/Boise St O 163.5",
+    "side": "O",
+    "line": 163.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 68.1,
+    "evPct": 30.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920576-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401920576",
+    "awayShort": "Marquette",
+    "homeShort": "Butler",
+    "gameLabel": "Marquette @ Butler",
+    "badge": "NCAA Spread",
+    "title": "Butler +7.5",
+    "pickText": "Butler +7.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 74.0,
+    "evPct": 41.3,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920576-total",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401920576",
+    "awayShort": "Marquette",
+    "homeShort": "Butler",
+    "gameLabel": "Marquette @ Butler",
+    "badge": "NCAA Total",
+    "title": "Marquette/Butler O 146.5",
+    "side": "O",
+    "line": 146.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 81.8,
+    "evPct": 56.2,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401917589-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401917589",
+    "awayShort": "Santa Clara",
+    "homeShort": "Oregon St",
+    "gameLabel": "Santa Clara @ Oregon St",
+    "badge": "NCAA Spread",
+    "title": "Oregon St -2.5",
+    "pickText": "Oregon St -2.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 80.8,
+    "evPct": 54.3,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401911194-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401911194",
+    "awayShort": "SE Louisiana",
+    "homeShort": "Dayton",
+    "gameLabel": "SE Louisiana @ Dayton",
+    "badge": "NCAA Spread",
+    "title": "SE Louisiana +17.5",
+    "pickText": "SE Louisiana +17.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 70.6,
+    "evPct": 34.8,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920577-ats",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "SPREADS",
+    "gameId": "401920577",
+    "awayShort": "St John's",
+    "homeShort": "Seton Hall",
+    "gameLabel": "St John's @ Seton Hall",
+    "badge": "NCAA Spread",
+    "title": "Seton Hall +8.5",
+    "pickText": "Seton Hall +8.5",
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 63.9,
+    "evPct": 22.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NCAA-401920577-total",
+    "dateYmd": "20261223",
+    "dateIso": "2026-12-23",
+    "dateStr": "12-23",
+    "ts": 1797989085564,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401920577",
+    "awayShort": "St John's",
+    "homeShort": "Seton Hall",
+    "gameLabel": "St John's @ Seton Hall",
+    "badge": "NCAA Total",
+    "title": "St John's/Seton Hall O 142.5",
+    "side": "O",
+    "line": 142.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 83.7,
+    "evPct": 59.8,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
     "id": "NCAA-401919013-total",
     "dateYmd": "20261222",
     "dateIso": "2026-12-22",
@@ -20,9 +313,9 @@
     "probPct": 55.7,
     "evPct": 6.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "WKU 93 - TULN 88 \u2022 Tot 181 vs 152.5"
   },
   {
     "id": "NCAA-401911387-total",
@@ -45,9 +338,9 @@
     "probPct": 60.5,
     "evPct": 15.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "CHSO 78 - IUIN 98 \u2022 Tot 176 vs 162.5"
   },
   {
     "id": "NCAA-401923314-total",
@@ -70,9 +363,9 @@
     "probPct": 64.2,
     "evPct": 22.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "FAIR 70 - UNH 66 \u2022 Tot 136 vs 135.5"
   },
   {
     "id": "NCAA-401921103-ats",
@@ -94,9 +387,9 @@
     "probPct": 67.8,
     "evPct": 29.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "TXSO 83 - RICE 79 (Final)"
   },
   {
     "id": "NCAA-401921103-total",
@@ -119,9 +412,9 @@
     "probPct": 58.1,
     "evPct": 10.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "TXSO 83 - RICE 79 \u2022 Tot 162 vs 154.5"
   },
   {
     "id": "NCAA-401925635-ats",
@@ -143,9 +436,9 @@
     "probPct": 66.4,
     "evPct": 26.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "COPP 57 - JMU 70 (Final)"
   },
   {
     "id": "NCAA-401925635-total",
@@ -168,9 +461,9 @@
     "probPct": 71.8,
     "evPct": 37.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "COPP 57 - JMU 70 \u2022 Tot 127 vs 138.5"
   },
   {
     "id": "NCAA-401921040-ats",
@@ -192,9 +485,9 @@
     "probPct": 70.3,
     "evPct": 34.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "JKST 52 - LT 65 (Final)"
   },
   {
     "id": "NCAA-401921040-total",
@@ -217,9 +510,9 @@
     "probPct": 66.1,
     "evPct": 26.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "JKST 52 - LT 65 \u2022 Tot 117 vs 135.5"
   },
   {
     "id": "NCAA-401909736-ats",
@@ -241,9 +534,9 @@
     "probPct": 88.1,
     "evPct": 68.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "PRES 76 - WAKE 94 (Final)"
   },
   {
     "id": "NCAA-401909736-total",
@@ -266,9 +559,9 @@
     "probPct": 83.3,
     "evPct": 59.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "PRES 76 - WAKE 94 \u2022 Tot 170 vs 148.5"
   },
   {
     "id": "NCAA-401925903-ats",
@@ -290,9 +583,9 @@
     "probPct": 73.3,
     "evPct": 39.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NORF 73 - DREX 77 (Final)"
   },
   {
     "id": "NCAA-401912219-ats",
@@ -314,9 +607,9 @@
     "probPct": 56.4,
     "evPct": 7.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "AMER 57 - PENN 73 (Final)"
   },
   {
     "id": "NCAA-401909704-total",
@@ -339,9 +632,9 @@
     "probPct": 56.2,
     "evPct": 7.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "BCU 73 - FSU 76 \u2022 Tot 149 vs 157.5"
   },
   {
     "id": "NCAA-401920575-total",
@@ -683,9 +976,9 @@
     "probPct": 74.2,
     "evPct": 41.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "WKU 93 - TULN 88 (Final)"
   },
   {
     "id": "NCAA-401918460-ats",
@@ -707,9 +1000,9 @@
     "probPct": 55.2,
     "evPct": 5.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "CCU 80 - W&M 88 (Final)"
   },
   {
     "id": "NCAA-401918460-total",
@@ -732,9 +1025,9 @@
     "probPct": 65.3,
     "evPct": 24.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "CCU 80 - W&M 88 \u2022 Tot 168 vs 158.5"
   },
   {
     "id": "NCAA-401921759-total",
@@ -757,9 +1050,9 @@
     "probPct": 72.9,
     "evPct": 39.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "TOW 48 - UCF 83 \u2022 Tot 131 vs 143.5"
   },
   {
     "id": "NCAA-401925778-ats",
@@ -781,9 +1074,9 @@
     "probPct": 82.9,
     "evPct": 58.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UTM 79 - DAV 98 (Final)"
   },
   {
     "id": "NCAA-401917584-ats",
@@ -805,9 +1098,9 @@
     "probPct": 70.8,
     "evPct": 35.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "CSUB 72 - USD 76 (Final)"
   },
   {
     "id": "NCAA-401917584-total",
@@ -830,9 +1123,9 @@
     "probPct": 63.9,
     "evPct": 22.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "CSUB 72 - USD 76 \u2022 Tot 148 vs 147.5"
   },
   {
     "id": "NCAA-401911317-ats",
@@ -854,9 +1147,9 @@
     "probPct": 59.7,
     "evPct": 14.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "STBK 71 - BRWN 78 (Final)"
   },
   {
     "id": "NCAA-401911317-total",
@@ -879,9 +1172,9 @@
     "probPct": 79.4,
     "evPct": 51.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "STBK 71 - BRWN 78 \u2022 Tot 149 vs 137.5"
   },
   {
     "id": "NCAA-401917587-total",
@@ -904,9 +1197,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "PORT 83 - LBSU 75 \u2022 Tot 158 vs 146.5"
   },
   {
     "id": "NCAA-401921164-ats",
@@ -928,9 +1221,9 @@
     "probPct": 73.8,
     "evPct": 40.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NCAT 70 - CLT 89 (Final)"
   },
   {
     "id": "NCAA-401921164-total",
@@ -953,9 +1246,9 @@
     "probPct": 72.3,
     "evPct": 38.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NCAT 70 - CLT 89 \u2022 Tot 159 vs 142.5"
   },
   {
     "id": "NCAA-401918063-ats",
@@ -977,9 +1270,9 @@
     "probPct": 62.4,
     "evPct": 19.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NE 57 - CAL 73 (Final)"
   },
   {
     "id": "NCAA-401917588-total",
@@ -1002,9 +1295,9 @@
     "probPct": 85.0,
     "evPct": 62.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "WYO 67 - LMU 71 \u2022 Tot 138 vs 140.5"
   },
   {
     "id": "NCAA-401911833-ats",
@@ -1026,9 +1319,9 @@
     "probPct": 69.6,
     "evPct": 32.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "WCU 84 - WOF 72 (Final)"
   },
   {
     "id": "NCAA-401911833-total",
@@ -1051,9 +1344,9 @@
     "probPct": 87.2,
     "evPct": 66.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "WCU 84 - WOF 72 \u2022 Tot 156 vs 150.5"
   },
   {
     "id": "NCAA-401911062-ats",
@@ -1075,9 +1368,9 @@
     "probPct": 69.6,
     "evPct": 32.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "BUF 59 - URI 67 (Final)"
   },
   {
     "id": "NCAA-401911062-total",
@@ -1100,9 +1393,9 @@
     "probPct": 73.7,
     "evPct": 40.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "BUF 59 - URI 67 \u2022 Tot 126 vs 144.5"
   },
   {
     "id": "NCAA-401920575-ats",
