@@ -44,9 +44,9 @@
     "probPct": 61.3,
     "evPct": 17.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NJIT 69 - WAG 71 (Final)"
   },
   {
     "id": "NCAA-401920874-total",
@@ -69,9 +69,9 @@
     "probPct": 71.6,
     "evPct": 36.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NJIT 69 - WAG 71 \u2022 Tot 140 vs 131.5"
   },
   {
     "id": "NCAA-401928827-ats",
@@ -93,9 +93,9 @@
     "probPct": 82.3,
     "evPct": 57.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "OHIO 92 - RMU 74 (Final)"
   },
   {
     "id": "NCAA-401928827-total",
@@ -118,9 +118,9 @@
     "probPct": 62.2,
     "evPct": 18.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "OHIO 92 - RMU 74 \u2022 Tot 166 vs 147.5"
   },
   {
     "id": "NCAA-401929173-ats",
@@ -142,9 +142,9 @@
     "probPct": 57.0,
     "evPct": 8.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UNM 73 - BOIS 61 (Final)"
   },
   {
     "id": "NCAA-401929173-total",
@@ -167,9 +167,9 @@
     "probPct": 68.1,
     "evPct": 30.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "UNM 73 - BOIS 61 \u2022 Tot 134 vs 163.5"
   },
   {
     "id": "NCAA-401920576-ats",
@@ -191,9 +191,9 @@
     "probPct": 74.0,
     "evPct": 41.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MARQ 80 - BTLR 77 (Final)"
   },
   {
     "id": "NCAA-401920576-total",
@@ -216,9 +216,9 @@
     "probPct": 81.8,
     "evPct": 56.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MARQ 80 - BTLR 77 \u2022 Tot 157 vs 146.5"
   },
   {
     "id": "NCAA-401917589-ats",
@@ -240,9 +240,9 @@
     "probPct": 80.8,
     "evPct": 54.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "SCU 100 - ORST 85 (Final)"
   },
   {
     "id": "NCAA-401911194-ats",
