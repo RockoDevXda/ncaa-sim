@@ -20,9 +20,9 @@
     "probPct": 54.4,
     "evPct": 3.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "SELA 54 - DAY 71 \u2022 Tot 125 vs 142.5"
   },
   {
     "id": "NCAA-401920874-ats",
@@ -264,9 +264,9 @@
     "probPct": 70.6,
     "evPct": 34.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "SELA 54 - DAY 71 (Final)"
   },
   {
     "id": "NCAA-401920577-ats",
@@ -288,9 +288,9 @@
     "probPct": 63.9,
     "evPct": 22.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "SJU 75 - HALL 68 (Final)"
   },
   {
     "id": "NCAA-401920577-total",
@@ -313,9 +313,9 @@
     "probPct": 83.7,
     "evPct": 59.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "SJU 75 - HALL 68 \u2022 Tot 143 vs 142.5"
   },
   {
     "id": "NCAA-401919013-total",
