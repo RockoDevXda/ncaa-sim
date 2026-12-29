@@ -1,5 +1,30 @@
 [
   {
+    "id": "NCAA-401920929-total",
+    "dateYmd": "20261229",
+    "dateIso": "2026-12-29",
+    "dateStr": "12-29",
+    "ts": 1798556404652,
+    "sport": "NCAA",
+    "marketType": "TOTALS",
+    "gameId": "401920929",
+    "awayShort": "Marist",
+    "homeShort": "Mount St Marys",
+    "gameLabel": "Marist @ Mount St Marys",
+    "badge": "NCAA Total",
+    "title": "Marist/Mount St Marys O 125.5",
+    "side": "O",
+    "line": 125.5,
+    "book": "Consensus",
+    "oddsAm": -110,
+    "probPct": 54.1,
+    "evPct": 3.3,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
     "id": "NCAA-401918095-total",
     "dateYmd": "20261229",
     "dateIso": "2026-12-29",
@@ -1633,9 +1658,9 @@
     "probPct": 89.7,
     "evPct": 71.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "COR 64 - WASH 85 (Final)"
   },
   {
     "id": "NCAA-401924726-total",
@@ -1658,9 +1683,9 @@
     "probPct": 57.5,
     "evPct": 9.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "COR 64 - WASH 85 \u2022 Tot 149 vs 159.5"
   },
   {
     "id": "NCAA-401911194-total",
